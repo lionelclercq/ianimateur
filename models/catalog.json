@@ -1,0 +1,10 @@
+{
+  "conversation": {
+    "name": "Qwen3-0.6B",
+    "version": "1.0.0",
+    "url": "https://github.com/lionelclercq/ianimateur/raw/main/models/cpu-int4-kld-block-128",
+    "sha256": "35fe34321ea9b1eaa43dfa648dd199903d01d93f97dc2b24fe1d16079ebea957",
+    "size": 536027089,
+    "packaging": "huggingface"
+  }
+}
